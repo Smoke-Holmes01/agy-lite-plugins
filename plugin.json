@@ -1,0 +1,7 @@
+{
+  "name": "agy-lite-plugins",
+  "displayName": "AGY Lite Plugins",
+  "description": "Lightweight Antigravity suite: Project Partitions, Archived Conversations, Context & Quota Telemetry Bar, and Reasoning Effort Slider.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg"
+}

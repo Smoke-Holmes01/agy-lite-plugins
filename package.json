@@ -1,0 +1,37 @@
+{
+  "name": "agy-lite-plugins",
+  "version": "1.0.0",
+  "description": "Lightweight Antigravity suite: Project Partitions, Archived Conversations, Context & Cache Telemetry Bar, and Reasoning Effort Slider.",
+  "license": "GPL-3.0-only",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Smoke-Holmes01/agy-lite-plugins.git"
+  },
+  "homepage": "https://github.com/Smoke-Holmes01/agy-lite-plugins#readme",
+  "bugs": {
+    "url": "https://github.com/Smoke-Holmes01/agy-lite-plugins/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "developer-tools",
+    "ai-coding",
+    "context-monitor",
+    "reasoning-effort",
+    "cdp",
+    "zero-dependencies"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "install:plugin": "node tools/install-plugin.cjs --install",
+    "uninstall:plugin": "node tools/install-plugin.cjs --uninstall",
+    "status": "node tools/install-plugin.cjs --status",
+    "inject": "node inject.js",
+    "remove": "node remove.js",
+    "daemon": "node sidecars/daemon/main.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

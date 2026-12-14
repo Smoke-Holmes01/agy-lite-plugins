@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+*.log
+*.tmp
+.daemon.pid
+config.json
+project-partitions.json
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.bak
+*.swp

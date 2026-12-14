@@ -1,0 +1,9 @@
+{
+  "command": "node",
+  "args": [
+    "main.mjs"
+  ],
+  "restart_policy": "always",
+  "display_name": "AGY Lite Daemon",
+  "description": "Lightweight CDP injector and telemetry sidecar for AGY Lite Plugins."
+}

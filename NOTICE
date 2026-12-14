@@ -1,0 +1,35 @@
+AGY Lite Plugins
+Derived from Obsidian Prism (https://github.com/RMvdesi/obsidian-prism),
+Copyright (C) 2026 RMvdesi — Licensed under GNU General Public License v3.0 (GPL-3.0-only).
+
+================================================================================
+1. LICENSE & DERIVATIVE NOTICE (GPL-3.0 + Section 5 & Section 7)
+================================================================================
+
+This derivative work (`agy-lite-plugins`, modified on 2026-12-14) extracts and
+simplifies selected modules from Obsidian Prism while removing unrelated visual
+themes, wallpapers, mascots, DLC, translators, and media viewers.
+
+In accordance with GNU GPL v3.0 Sections 4, 5, and 7:
+  - This project as a whole is licensed under GPL-3.0-only (`LICENSE`).
+  - Original attribution to the upstream project is preserved:
+      * Project: Obsidian Prism
+      * Author:  RMvdesi
+      * Source:  https://github.com/RMvdesi/obsidian-prism
+  - AGY Lite Plugins is an independent derivative and is NOT an official release
+    of Obsidian Prism or endorsed by RMvdesi or Google LLC.
+
+================================================================================
+2. UPSTREAM OPEN-SOURCE COMPONENTS (MIT LICENSE — GPL-3.0 COMPATIBLE)
+================================================================================
+
+See `THIRD_PARTY_NOTICES.md` for full MIT copyright and permission notices of:
+  - ATtacK030130/antigrative-dashboard (https://github.com/ATtacK030130/antigrative-dashboard)
+  - LLYSH-HANNARI/antigravity-Codex-Claude-effort-slider (https://github.com/LLYSH-HANNARI/antigravity-Codex-Claude-effort-slider)
+
+================================================================================
+3. NON-AFFILIATION DISCLAIMER
+================================================================================
+
+"Antigravity" and "Google" are trademarks or product names of Google LLC,
+referenced solely to describe compatibility.

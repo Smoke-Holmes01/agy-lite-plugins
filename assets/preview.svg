@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="AGY Lite Plugins UI Preview">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="sliderFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="440" rx="18" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="958" height="438" rx="17" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="960" height="52" rx="18" fill="rgba(255,255,255,0.03)"/>
+  <line x1="0" y1="52" x2="960" y2="52" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="28" cy="26" r="6" fill="#ef4444" opacity="0.85"/>
+  <circle cx="48" cy="26" r="6" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="68" cy="26" r="6" fill="#10b981" opacity="0.85"/>
+  <text x="96" y="31" fill="#f4f4f5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" font-weight="700">AGY Lite Plugins</text>
+  <text x="228" y="31" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12">Zero-dependency Antigravity Extension Suite (v1.0.0)</text>
+  <rect x="760" y="14" width="176" height="24" rx="12" fill="rgba(59,130,246,0.16)" stroke="rgba(96,165,250,0.4)"/>
+  <text x="848" y="30" text-anchor="middle" fill="#93c5fd" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="600">Pure DOM · Native Theme</text>
+
+  <!-- Card 1: Project Partitions & Archived -->
+  <rect x="24" y="72" width="290" height="344" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="42" y="98" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700">1. Project Partitions &amp; Archive</text>
+  <text x="42" y="116" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">3-level sidebar folders + clean archive modal</text>
+
+  <rect x="40" y="132" width="258" height="34" rx="8" fill="rgba(59,130,246,0.14)" stroke="rgba(96,165,250,0.35)"/>
+  <text x="54" y="153" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">▾ Workspaces (Partition)</text>
+
+  <rect x="52" y="174" width="246" height="30" rx="6" fill="rgba(255,255,255,0.05)"/>
+  <text x="66" y="193" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" font-weight="600">▾ agy-lite-plugins</text>
+
+  <rect x="68" y="210" width="230" height="24" rx="5" fill="rgba(255,255,255,0.03)"/>
+  <text x="80" y="226" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">• Telemetry capsule refinement</text>
+  <rect x="68" y="238" width="230" height="24" rx="5" fill="rgba(255,255,255,0.03)"/>
+  <text x="80" y="254" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">• Effort slider integration</text>
+
+  <rect x="40" y="274" width="258" height="32" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="54" y="294" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12">▸ Experiments (Partition)</text>
+
+  <rect x="40" y="356" width="258" height="36" rx="8" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.35)"/>
+  <text x="58" y="378" fill="#6ee7b7" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">Archived Conversations (Search · Restore)</text>
+
+  <!-- Card 2: Context & Quota Telemetry Bar -->
+  <rect x="334" y="72" width="322" height="344" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="352" y="98" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700">2. Context &amp; Cache Telemetry Bar</text>
+  <text x="352" y="116" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">Bar-only pill below composer + detailed popover</text>
+
+  <!-- Expanded Popover Mock -->
+  <rect x="352" y="132" width="286" height="218" rx="10" fill="#18181b" stroke="rgba(255,255,255,0.16)"/>
+  <text x="366" y="154" fill="#f4f4f5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">Context Window</text>
+  <text x="624" y="154" text-anchor="end" fill="#f59e0b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700">74% · 380k / 512k</text>
+
+  <!-- 3-slice breakdown bar -->
+  <rect x="366" y="166" width="258" height="8" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <rect x="366" y="166" width="46" height="8" rx="4" fill="#60a5fa"/>
+  <rect x="412" y="166" width="84" height="8" fill="#34d399"/>
+  <rect x="496" y="166" width="60" height="8" rx="2" fill="#f59e0b"/>
+  <text x="366" y="190" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10.5">● System 18%   ● Messages 44%   ● Tools 38%</text>
+
+  <!-- Metrics row -->
+  <rect x="366" y="204" width="80" height="44" rx="7" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="374" y="220" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10">TPS</text>
+  <text x="374" y="238" fill="#f4f4f5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">68.4 t/s</text>
+
+  <rect x="454" y="204" width="80" height="44" rx="7" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="462" y="220" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10">TTFT</text>
+  <text x="462" y="238" fill="#f4f4f5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">650 ms</text>
+
+  <rect x="542" y="204" width="82" height="44" rx="7" fill="rgba(59,130,246,0.12)" stroke="rgba(96,165,250,0.35)"/>
+  <text x="550" y="220" fill="#93c5fd" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10">Cache [Latest]</text>
+  <text x="550" y="238" fill="#f4f4f5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">99%</text>
+
+  <!-- Quota bars -->
+  <text x="366" y="272" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">5h Window</text>
+  <text x="624" y="272" text-anchor="end" fill="#6ee7b7" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">90% · 4h 20m</text>
+  <rect x="366" y="278" width="258" height="6" rx="3" fill="rgba(255,255,255,0.1)"/>
+  <rect x="366" y="278" width="232" height="6" rx="3" fill="#10b981"/>
+
+  <text x="366" y="306" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">Weekly</text>
+  <text x="624" y="306" text-anchor="end" fill="#93c5fd" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">73% · 1d 20h</text>
+  <rect x="366" y="312" width="258" height="6" rx="3" fill="rgba(255,255,255,0.1)"/>
+  <rect x="366" y="312" width="188" height="6" rx="3" fill="#3b82f6"/>
+
+  <!-- Capsule Pill Bottom -->
+  <rect x="352" y="364" width="236" height="28" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.22)"/>
+  <circle cx="368" cy="378" r="4" fill="#f59e0b"/>
+  <text x="380" y="382" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" font-weight="500">Ctx 74% · Cache 99% · 5h 90%</text>
+
+  <!-- Card 3: Effort Slider & Settings -->
+  <rect x="676" y="72" width="260" height="344" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="694" y="98" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700">3. Effort Slider &amp; Settings</text>
+  <text x="694" y="116" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">Pure-DOM slider + toolbar popover</text>
+
+  <!-- Slider Card -->
+  <rect x="692" y="132" width="228" height="102" rx="10" fill="#18181b" stroke="rgba(255,255,255,0.16)"/>
+  <text x="706" y="156" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5">Reasoning Effort</text>
+  <text x="906" y="156" text-anchor="end" fill="#c084fc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11.5" font-weight="700">High</text>
+  <rect x="706" y="172" width="200" height="28" rx="14" fill="rgba(148,163,184,0.18)"/>
+  <rect x="706" y="172" width="152" height="28" rx="14" fill="url(#sliderFill)"/>
+  <circle cx="858" cy="186" r="12" fill="#ffffff"/>
+  <text x="706" y="218" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10.5">Per-model memory · fast / quick / full</text>
+
+  <!-- Settings Card -->
+  <rect x="692" y="248" width="228" height="148" rx="10" fill="#18181b" stroke="rgba(255,255,255,0.16)"/>
+  <text x="706" y="272" fill="#f4f4f5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">AGY Lite Settings</text>
+  <text x="706" y="298" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">Project Partitions</text>
+  <rect x="874" y="286" width="32" height="16" rx="8" fill="#2563eb"/>
+  <circle cx="898" cy="294" r="6" fill="#ffffff"/>
+  <text x="706" y="324" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">Archived Manager</text>
+  <rect x="874" y="312" width="32" height="16" rx="8" fill="#2563eb"/>
+  <circle cx="898" cy="320" r="6" fill="#ffffff"/>
+  <text x="706" y="350" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">Context Telemetry</text>
+  <rect x="874" y="338" width="32" height="16" rx="8" fill="#2563eb"/>
+  <circle cx="898" cy="346" r="6" fill="#ffffff"/>
+  <text x="706" y="376" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11">Reasoning Slider</text>
+  <rect x="874" y="364" width="32" height="16" rx="8" fill="#2563eb"/>
+  <circle cx="898" cy="372" r="6" fill="#ffffff"/>
+</svg>
